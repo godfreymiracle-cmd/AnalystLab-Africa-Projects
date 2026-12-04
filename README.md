@@ -14,6 +14,9 @@ Each week's work sits in its own folder with its own README that explains the pr
 | 4 | **Consumer Complaint Trends & Response Intelligence Dashboard**: cleaned and validated 62,516 Bank of America complaint records (2017 to 2023) and built a four-page Power BI dashboard with validated KPIs, insights and recommendations | Microsoft Power BI (Power Query, DAX, slicers, page navigation), MySQL (validation checks) | [Week4_Godfrey_Miracle](Week4_Godfrey_Miracle) |
 | 5 | **Morocco Electricity Consumption Analysis**: cleaned and explored 52,416 ten-minute electricity readings from three zones (2017), analysed patterns by hour, day and month, tested the links with temperature, humidity and wind speed, and delivered charts, insights and recommendations | Python (Pandas, NumPy), Jupyter Notebook, Matplotlib, Seaborn, Plotly | [Week5_Godfrey_Miracle](Week5_Godfrey_Miracle) |
 | 6 | S&P 500 Stock Market Performance and Business Intelligence Dashboard | Python, Pandas, Plotly, Dash | [Week6_Godfrey_Miracle](Week6_Godfrey_Miracle) |
+| Week | Project | Tools | Folder |
+|---|---|---|---|
+| 7 | Remote Work Intelligence Dashboard (2020 and 2021 surveys) | Python, Power BI, DAX | [Week7_Godfrey_Miracle](https://github.com/godfreymiracle-cmd/AnalystLab-Africa-Projects/tree/main/Week7_Godfrey_Miracle) |
 
 More weeks will be added as the internship continues
 
