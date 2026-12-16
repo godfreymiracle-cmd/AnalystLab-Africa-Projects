@@ -1,0 +1,62 @@
+Batch,Factor,Description,Operator Error,Minutes
+422111,2,Batch change,Yes,60.0
+422112,2,Batch change,Yes,20.0
+422113,2,Batch change,Yes,50.0
+422117,2,Batch change,Yes,10.0
+422130,2,Batch change,Yes,20.0
+422138,3,Labeling error,No,20.0
+422145,3,Labeling error,No,22.0
+422114,4,Inventory shortage,No,25.0
+422119,4,Inventory shortage,No,25.0
+422120,4,Inventory shortage,No,20.0
+422123,4,Inventory shortage,No,43.0
+422131,4,Inventory shortage,No,20.0
+422135,4,Inventory shortage,No,30.0
+422139,4,Inventory shortage,No,20.0
+422147,4,Inventory shortage,No,17.0
+422148,4,Inventory shortage,No,25.0
+422120,5,Product spill,Yes,15.0
+422124,5,Product spill,Yes,20.0
+422128,5,Product spill,Yes,22.0
+422114,6,Machine adjustment,Yes,15.0
+422117,6,Machine adjustment,Yes,5.0
+422118,6,Machine adjustment,Yes,14.0
+422124,6,Machine adjustment,Yes,20.0
+422127,6,Machine adjustment,Yes,23.0
+422139,6,Machine adjustment,Yes,15.0
+422140,6,Machine adjustment,Yes,50.0
+422142,6,Machine adjustment,Yes,30.0
+422143,6,Machine adjustment,Yes,40.0
+422144,6,Machine adjustment,Yes,30.0
+422146,6,Machine adjustment,Yes,30.0
+422147,6,Machine adjustment,Yes,60.0
+422111,7,Machine failure,No,15.0
+422118,7,Machine failure,No,16.0
+422121,7,Machine failure,No,15.0
+422122,7,Machine failure,No,25.0
+422123,7,Machine failure,No,30.0
+422128,7,Machine failure,No,30.0
+422133,7,Machine failure,No,20.0
+422134,7,Machine failure,No,30.0
+422143,7,Machine failure,No,18.0
+422146,7,Machine failure,No,25.0
+422147,7,Machine failure,No,30.0
+422112,8,Batch coding error,Yes,20.0
+422126,8,Batch coding error,Yes,44.0
+422134,8,Batch coding error,Yes,20.0
+422137,8,Batch coding error,Yes,30.0
+422144,8,Batch coding error,Yes,24.0
+422148,8,Batch coding error,Yes,7.0
+422120,9,Conveyor belt jam,No,17.0
+422115,10,Calibration error,Yes,24.0
+422131,10,Calibration error,Yes,10.0
+422137,10,Calibration error,Yes,15.0
+422118,11,Label switch,Yes,10.0
+422125,11,Label switch,Yes,10.0
+422140,11,Label switch,Yes,13.0
+422118,12,Other,No,20.0
+422125,12,Other,No,10.0
+422129,12,Other,No,15.0
+422135,12,Other,No,15.0
+422141,12,Other,No,7.0
+422146,12,Other,No,7.0
