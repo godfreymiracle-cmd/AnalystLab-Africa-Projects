@@ -17,8 +17,6 @@ Each week's work sits in its own folder with its own README that explains the pr
 | 7 | Remote Work Intelligence Dashboard (2020 and 2021 surveys) | Python, Power BI, DAX | [Week7_Godfrey_Miracle](https://github.com/godfreymiracle-cmd/AnalystLab-Africa-Projects/tree/main/Week7_Godfrey_Miracle) |
 | 8 | Manufacturing Line Productivity, Downtime and Efficiency Analysis | Python, Pandas, Power BI, DAX | [Week8_Godfrey_Miracle](Week8_Godfrey_Miracle) |
 
-More weeks will be added as the internship continues
-
 ## Skills shown
 
 - Data cleaning and data quality checks
